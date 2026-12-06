@@ -1,0 +1,12 @@
+[project]
+name = "rag-system"
+version = "1.0.0"
+description = "Production-style RAG: hybrid retrieval, re-ranking, cited answers with Claude, evaluation."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

@@ -1,0 +1,10 @@
+{"question": "How many days of paid annual leave do employees get?", "reference": "24 days per calendar year.", "expected_evidence": "24 days of paid annual leave"}
+{"question": "Can I carry over unused vacation days?", "reference": "Yes, up to 5 days, to be used before March 31.", "expected_evidence": "carried over"}
+{"question": "What is the daily meal limit when travelling?", "reference": "$75 per day.", "expected_evidence": "$75 per day"}
+{"question": "Who needs to approve an expense of $1500?", "reference": "A department director.", "expected_evidence": "department director"}
+{"question": "How fast must security incidents be reported?", "reference": "Within 1 hour of discovery.", "expected_evidence": "within 1 hour"}
+{"question": "How often do I work from home?", "reference": "Up to 3 days per week with manager approval.", "expected_evidence": "3 days per week"}
+{"question": "What constant is commonly used in reciprocal rank fusion?", "reference": "k = 60.", "expected_evidence": "k of 60"}
+{"question": "Why use a cross-encoder only on top candidates?", "reference": "Because it is slower than a bi-encoder.", "expected_evidence": "cross-encoder"}
+{"question": "What chunk size is typical?", "reference": "300 to 800 tokens with 10-20% overlap.", "expected_evidence": "300 to 800 tokens"}
+{"question": "What is the home office stipend?", "reference": "A one-time $600.", "expected_evidence": "$600"}

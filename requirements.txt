@@ -1,0 +1,16 @@
+anthropic>=0.70
+chromadb>=0.5
+sentence-transformers>=3.0
+rank-bm25>=0.2.2
+pypdf>=4.0
+beautifulsoup4>=4.12
+tiktoken>=0.7
+pydantic-settings>=2.3
+fastapi>=0.111
+uvicorn[standard]>=0.30
+streamlit>=1.36
+python-multipart>=0.0.9
+pytest>=8.0
+ollama
+openai>=1.40
+brotli>=1.2   # httpx2 (used by openai) needs output_buffer_limit support
