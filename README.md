@@ -61,7 +61,7 @@ Requires **Python 3.10+**. Embeddings and re-ranking run locally, so you only ne
 | **Anthropic Claude** | https://console.anthropic.com | `RAG_LLM_PROVIDER=anthropic` · `ANTHROPIC_API_KEY=...` · `RAG_LLM_MODEL=claude-opus-5-5` |
 
 ```bash
-git clone https://github.com/<you>/<repo>.git && cd <repo>
+git clone https://github.com/abubakr97261/production-rag-system.git && cd production-rag-system
 python -m venv .venv
 # Windows: .venv\Scripts\activate     macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
